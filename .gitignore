@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+data/
+models/
+embeddings/
+*.pdf
+*.zip
+db/
+.gradio/
